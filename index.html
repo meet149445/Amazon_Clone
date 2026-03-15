@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Clone</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-logo"><img src="images/logo.png" alt="Logo"></div>
+  <div class="nav-location">
+    <div class="location-text">
+      <span class="deliver-to">Deliver to</span>
+      <span class="country"><i class="fa-solid fa-location-dot"></i> US</span>
+    </div>
+  </div>
+  <div class="nav-search">
+    <select class="search-dropdown"><option>All</option></select>
+    <input type="text" class="search-input" placeholder="Search Amazon">
+    <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+  <div class="nav-tools">
+    <div class="nav-tool-item">
+      <span class="nav-tool-1">Hello, sign in</span>
+      <span class="nav-tool-2">Account & Lists <i class="fa-solid fa-caret-down"></i></span>
+    </div>
+    <div class="nav-tool-item">
+      <span class="nav-tool-1">Returns</span>
+      <span class="nav-tool-2">& Orders</span>
+    </div>
+    <div class="nav-cart">
+      <i class="fa-solid fa-cart-shopping cart-icon"></i>
+      <span class="cart-count">0</span>
+      <span class="cart-text">Cart</span>
+    </div>
+  </div>
+</header>
+
+<nav class="subnav">
+  <div class="subnav-item"><i class="fa-solid fa-bars"></i> All</div>
+  <div class="subnav-item">Today's Deals</div>
+  <div class="subnav-item">Customer Service</div>
+  <div class="subnav-item">Registry</div>
+  <div class="subnav-item">Gift Cards</div>
+</nav>
+
+<div class="hero">
+  <img src="images/hero.jpg" alt="Hero">
+</div>
+
+<main>
+  <div class="cards-grid">
+    <div class="card">
+      <h2>Gaming accessories</h2>
+      <div class="card-images-grid">
+        <div class="card-item"><img src="images/cat1.jpg" alt="I"><span>Headsets</span></div>
+        <div class="card-item"><img src="images/cat2.jpg" alt="I"><span>Keyboards</span></div>
+        <div class="card-item"><img src="images/cat3.jpg" alt="I"><span>Mice</span></div>
+        <div class="card-item"><img src="images/cat4.jpg" alt="I"><span>Chairs</span></div>
+      </div>
+      <a href="#" class="card-link">See more</a>
+    </div>
+    <div class="card">
+      <h2>Shop deals in Fashion</h2>
+      <img src="images/fashion.jpg" style="width:100%;height:100%;object-fit:cover;margin-bottom:15px" alt="img">
+      <a href="#" class="card-link">See more</a>
+    </div>
+    <div class="card">
+      <h2>Refresh your space</h2>
+      <div class="card-images-grid">
+        <div class="card-item"><img src="images/home1.jpg" alt="I"><span>Dining</span></div>
+        <div class="card-item"><img src="images/home2.jpg" alt="I"><span>Home</span></div>
+        <div class="card-item"><img src="images/home3.jpg" alt="I"><span>Kitchen</span></div>
+        <div class="card-item"><img src="images/home4.jpg" alt="I"><span>Health</span></div>
+      </div>
+      <a href="#" class="card-link">See more</a>
+    </div>
+    <div class="card">
+      <h2>Electronics</h2>
+      <img src="images/elec.jpg" style="width:100%;height:100%;object-fit:cover;margin-bottom:15px" alt="img">
+      <a href="#" class="card-link">See more</a>
+    </div>
+  </div>
+
+  <div class="deals-section">
+    <div class="deals-header"><h2>Today's Deals</h2><a href="#" class="deal-link">See all</a></div>
+    <div class="deals-carousel">
+      <div class="deal-card">
+        <div class="deal-img"><img src="images/deal1.jpg" alt="D1"></div>
+        <div><span class="deal-badge">Up to 40% off</span><span class="deal-text">Deal of the Day</span></div>
+        <div class="deal-title">Premium Laptops</div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-img"><img src="images/deal2.jpg" alt="D2"></div>
+        <div><span class="deal-badge">25% off</span><span class="deal-text">Limited time</span></div>
+        <div class="deal-title">Apparel</div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-img"><img src="images/deal3.jpg" alt="D3"></div>
+        <div><span class="deal-badge">15% off</span><span class="deal-text">Top brand deal</span></div>
+        <div class="deal-title">Headphones</div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-img"><img src="images/deal4.jpg" alt="D4"></div>
+        <div><span class="deal-badge">30% off</span><span class="deal-text">Deal of the Day</span></div>
+        <div class="deal-title">Smartwatches</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="listing-section">
+    <aside class="sidebar">
+      <div class="sidebar-title">Department</div>
+      <ul class="sidebar-list">
+        <li><a href="#">Electronics</a></li><li><a href="#">Computers</a></li>
+      </ul>
+      <div class="sidebar-title">Customer Reviews</div>
+      <div class="sidebar-rating">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div><span>& Up</span>
+      </div>
+      <div class="sidebar-title">Price</div>
+      <ul class="sidebar-list">
+        <li><a href="#">Under $25</a></li><li><a href="#">$25 to $50</a></li>
+      </ul>
+    </aside>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="prod-img-container"><img src="images/prod1.jpg" alt="P"></div>
+        <a href="#" class="prod-title">SAMSUNG Galaxy S23 Ultra Cell Phone</a>
+        <div class="prod-rating">
+          <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+          <a href="#" class="review-count">12,456</a>
+        </div>
+        <div class="prod-price"><span class="price-symbol">$</span><span class="price-whole">1,199</span><span class="price-fraction">99</span></div>
+        <img src="images/prime.png" class="prime-badge" alt="Prime">
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="prod-img-container"><img src="images/prod2.jpg" alt="P"></div>
+        <a href="#" class="prod-title">LG 27UP850N-W 27" IPS 4K UHD DisplayHDR 400 Monitor</a>
+        <div class="prod-rating">
+          <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+          <a href="#" class="review-count">4,231</a>
+        </div>
+        <div class="prod-price"><span class="price-symbol">$</span><span class="price-whole">399</span><span class="price-fraction">00</span></div>
+        <img src="images/prime.png" class="prime-badge" alt="Prime">
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="prod-img-container"><img src="images/prod3.jpg" alt="P"></div>
+        <a href="#" class="prod-title">Logitech MX Master 3S - Wireless Performance Mouse</a>
+        <div class="prod-rating">
+          <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+          <a href="#" class="review-count">23,109</a>
+        </div>
+        <div class="prod-price"><span class="price-symbol">$</span><span class="price-whole">99</span><span class="price-fraction">00</span></div>
+        <img src="images/prime.png" class="prime-badge" alt="Prime">
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+      
+      <div class="product-card">
+        <div class="prod-img-container"><img src="images/prod4.jpg" alt="P"></div>
+        <a href="#" class="prod-title">Keychron K2 Wireless Mechanical Keyboard</a>
+        <div class="prod-rating">
+          <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+          <a href="#" class="review-count">8,765</a>
+        </div>
+        <div class="prod-price"><span class="price-symbol">$</span><span class="price-whole">79</span><span class="price-fraction">99</span></div>
+        <img src="images/prime.png" class="prime-badge" alt="Prime">
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="back-to-top" onclick="window.scrollTo(0,0)">Back to top</div>
+  <div class="footer-links-container">
+    <div class="footer-links-col">
+      <h3>Get to Know Us</h3>
+      <ul><li><a href="#">Careers</a></li><li><a href="#">About Amazon</a></li></ul>
+    </div>
+    <div class="footer-links-col">
+      <h3>Make Money with Us</h3>
+      <ul><li><a href="#">Sell products</a></li><li><a href="#">Become Affiliate</a></li></ul>
+    </div>
+    <div class="footer-links-col">
+      <h3>Let Us Help You</h3>
+      <ul><li><a href="#">Your Account</a></li><li><a href="#">Your Orders</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-base">
+    <div class="footer-logo"><img src="images/footer-logo.png" alt="Logo"></div>
+    <div class="footer-copyright">© 1996-2026, Amazon.com, Inc. or its affiliates</div>
+  </div>
+</footer>
+
+</body>
+</html>
